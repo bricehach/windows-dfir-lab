@@ -150,3 +150,15 @@ Ce dépôt est consacré à des **laboratoires défensifs, à l'analyse de trace
 ## Fil conducteur
 
 **Collecter → préserver → analyser → corréler → reconstruire → vérifier → conclure → documenter**
+
+---
+
+## Parcours de formation — lot 001 (brouillon)
+
+Les fiches suivantes sont en cours de validation sur Windows. Les exemples sont relus mais pas encore exécutés en VM.
+
+- [DFIR-001 — Méthodologie d'investigation numérique](dfir-fundamentals/DFIR-001-methodologie-investigation.md)
+- [DFIR-002 — Architecture des journaux Windows](windows-event-logs/DFIR-002-architecture-journaux-windows.md)
+- [DFIR-003 — Analyse contextualisée des Event ID de sécurité](event-id/DFIR-003-event-id-securite.md)
+- [DFIR-004 — Collecte et préservation de fichiers EVTX](investigation-methodology/DFIR-004-collecte-preservation-evtx.md)
+- [DFIR-005 — Construction d'une timeline d'investigation](timelines/DFIR-005-construction-timeline.md)
