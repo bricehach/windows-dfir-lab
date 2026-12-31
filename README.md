@@ -180,3 +180,9 @@ Télémétrie Windows et exploitation EVTX. Exemples relus, validation en VM à 
 ## Parcours de formation — lot 003 (brouillon)
 
 [Investigation et artefacts Windows — cinq fiches](DFIR-Lot-003-index.md)
+
+---
+
+## Parcours de formation — lot 004 (brouillon)
+
+[NTFS et traces d'activité Windows — cinq fiches](DFIR-Lot-004-index.md)
