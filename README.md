@@ -174,3 +174,9 @@ Télémétrie Windows et exploitation EVTX. Exemples relus, validation en VM à 
 - [DFIR-008 — Journalisation PowerShell et analyse des blocs de script](windows-event-logs/DFIR-008-journalisation-powershell.md)
 - [DFIR-009 — Hayabusa — première analyse de journaux EVTX](hayabusa/DFIR-009-hayabusa-premiere-analyse.md)
 - [DFIR-010 — Chainsaw — recherche EVTX et analyse Sigma](chainsaw/DFIR-010-chainsaw-recherche-sigma.md)
+
+---
+
+## Parcours de formation — lot 003 (brouillon)
+
+[Investigation et artefacts Windows — cinq fiches](DFIR-Lot-003-index.md)
