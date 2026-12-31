@@ -162,3 +162,15 @@ Les fiches suivantes sont en cours de validation sur Windows. Les exemples sont 
 - [DFIR-003 — Analyse contextualisée des Event ID de sécurité](event-id/DFIR-003-event-id-securite.md)
 - [DFIR-004 — Collecte et préservation de fichiers EVTX](investigation-methodology/DFIR-004-collecte-preservation-evtx.md)
 - [DFIR-005 — Construction d'une timeline d'investigation](timelines/DFIR-005-construction-timeline.md)
+
+---
+
+## Parcours de formation — lot 002 (brouillon)
+
+Télémétrie Windows et exploitation EVTX. Exemples relus, validation en VM à réaliser.
+
+- [DFIR-006 — Sysmon — architecture, configuration et analyse](sysmon/DFIR-006-sysmon-architecture-configuration.md)
+- [DFIR-007 — Stratégies d'audit avancées Windows](windows-event-logs/DFIR-007-strategies-audit-avancees.md)
+- [DFIR-008 — Journalisation PowerShell et analyse des blocs de script](windows-event-logs/DFIR-008-journalisation-powershell.md)
+- [DFIR-009 — Hayabusa — première analyse de journaux EVTX](hayabusa/DFIR-009-hayabusa-premiere-analyse.md)
+- [DFIR-010 — Chainsaw — recherche EVTX et analyse Sigma](chainsaw/DFIR-010-chainsaw-recherche-sigma.md)
