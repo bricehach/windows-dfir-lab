@@ -192,3 +192,13 @@ Télémétrie Windows et exploitation EVTX. Exemples relus, validation en VM à 
 ## Parcours de formation — lot 005 (brouillon)
 
 [Activité utilisateur et périphériques Windows — cinq fiches](DFIR-Lot-005-index.md)
+
+---
+
+## Parcours de formation — lot 006 (brouillon)
+
+[Memory Forensics Windows — cinq fiches](DFIR-Lot-006-index.md)
+
+## Suivi du parcours et validation
+
+[Feuille de route DFIR — état des lots et ordre de revue](DFIR-ROADMAP.md)
